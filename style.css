@@ -1,14 +1,15 @@
 /* Sito personale di Fabio Ceseri. Dal 12/12/2026 in stile paolakafira.it (scelto da Fabio): fasce a tutta larghezza,
    foto grande in apertura, scritte nere, pulsanti neri arrotondati, fasce nere. Sempre chiaro, anche col Mac in modalità scura.
-   Mai bianco puro (Fabio, 12/10: «sa di avviso mortuario»): il chiaro è salvia tenue. */
+   Mai bianco puro (Fabio, 12/10: «sa di avviso mortuario»): il chiaro è salvia tenue.
+   Dal 25/12/2026 colori del personal brand (skill stile-fabio): salvia calda, carta, nero bosco, verde, sole. */
 @font-face { font-family: "Inter Tight"; src: url("font/inter-tight-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
 @font-face { font-family: "Inter Tight"; src: url("font/inter-tight-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
 @font-face { font-family: "Inter Tight"; src: url("font/inter-tight-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 
 :root {
-  --bg: #f7f8f4; --chiara: #eceee7; --nera: #0e0f0e; --card: #ffffff;
-  --ink: #111111; --muted: #55585c; --soft: #8a8d91; --rule: #dcdfd7;
-  --accent: #2f6b45; --accent-soft: #e3ece5;
+  --bg: #f6f5ef; --chiara: #f3efe6; --nera: #0e1f1a; --card: #fffdf8;
+  --ink: #0e1f1a; --muted: #3d4a44; --soft: #5a655f; --rule: #e4ddcf;
+  --accent: #1f5a45; --accent-soft: #e3efe8; --sole: #ffd28a;
   --display: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -27,15 +28,15 @@ header.top { background: var(--bg); border-bottom: 1px solid var(--rule); }
 header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 84px; }
 header.top.sopra { position: absolute; top: 0; left: 0; right: 0; z-index: 5; background: none; border: 0; color: #fff; }
 .firma { display: inline-flex; align-items: center; gap: 12px; font: 500 25px var(--display); letter-spacing: -.02em; }
-.sigla { display: inline-grid; place-items: center; width: 40px; height: 40px; background: var(--nera); color: #fff;
+.sigla { display: inline-grid; place-items: center; width: 40px; height: 40px; background: var(--accent); color: #fff;
   font: 600 16px var(--display); letter-spacing: -.02em; }
 .sopra .sigla { background: #fff; color: var(--nera); }
 nav.pagine { display: flex; align-items: center; gap: 6px; }
 nav.pagine a { font: 500 16px var(--display); padding: 6px 12px; position: relative; }
 nav.pagine a[aria-current="page"]::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: -6px; height: 2px; background: currentColor; }
 nav.pagine a:hover { opacity: .7; }
-nav.pagine a.pillola { margin-left: 10px; background: var(--nera); color: #fff; border-radius: 999px; padding: 8px 22px; }
-nav.pagine a.pillola:hover { opacity: 1; background: var(--accent); }
+nav.pagine a.pillola { margin-left: 10px; background: var(--accent); color: #fff; border-radius: 999px; padding: 8px 22px; }
+nav.pagine a.pillola:hover { opacity: 1; background: var(--sole); color: var(--nera); }
 
 /* Apertura della home: foto di Borgo a tutta larghezza, scura, con nome e motto */
 .apertura { position: relative; height: clamp(460px, 78vh, 720px); overflow: hidden; background: var(--nera); color: #fff; display: flex; align-items: flex-end; }
@@ -54,7 +55,7 @@ nav.pagine a.pillola:hover { opacity: 1; background: var(--accent); }
 .fascia.nera { background: var(--nera); color: #f1f1ef; }
 .titolo-fascia { font: 600 clamp(34px, 4vw, 46px)/1.1 var(--display); letter-spacing: -.03em; margin: 0 0 36px; }
 .fascia-intro { font-size: 18px; color: var(--muted); max-width: 36em; margin: -16px 0 28px; }
-.nera .fascia-intro { color: #b9bbb7; }
+.nera .fascia-intro { color: #b9c5be; }
 .fascia-azioni { margin: 8px 0 0; }
 
 /* Chi sono: testo a sinistra, foto a destra */
@@ -69,13 +70,13 @@ nav.pagine a.pillola:hover { opacity: 1; background: var(--accent); }
 .contatti a, .pill-vuota { display: inline-flex; align-items: center; gap: 9px; font: 600 16px var(--display); padding: 11px 24px; border-radius: 999px;
   border: 1.5px solid var(--ink); transition: background-color .15s, color .15s, border-color .15s; }
 .contatti a:hover, .pill-vuota:hover { background: var(--ink); color: var(--bg); }
-.contatti a.primo { background: var(--ink); color: var(--bg); }
-.contatti a.primo:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.contatti a.primo { background: var(--accent); border-color: var(--accent); color: #fff; }
+.contatti a.primo:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 .contatti svg { width: 18px; height: 18px; }
 .nera .contatti a { border-color: #f1f1ef; }
 .nera .contatti a:hover { background: #f1f1ef; color: var(--nera); }
-.nera .contatti a.primo { background: #f1f1ef; color: var(--nera); }
-.nera .contatti a.primo:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.nera .contatti a.primo { background: var(--sole); border-color: var(--sole); color: var(--nera); }
+.nera .contatti a.primo:hover { background: #f1f1ef; border-color: #f1f1ef; color: var(--nera); }
 
 /* Elenchi (progetti, libri) */
 ul.elenco { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
@@ -89,18 +90,18 @@ ul.elenco a, ul.elenco .riga { display: grid; grid-template-columns: 1fr auto; g
 ul.elenco a:hover .titolo { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
 ul.elenco a:hover .dove svg { transform: translate(2px, -2px); }
 .riga .dove { font-size: 13px; border: 1px solid var(--rule); border-radius: 999px; padding: 2px 10px; }
-.nera ul.elenco, .nera ul.elenco li { border-color: #2c2e2b; }
-.nera .desc { color: #a9aba7; }
-.nera .dove { color: #8d908b; }
+.nera ul.elenco, .nera ul.elenco li { border-color: #24382f; }
+.nera .desc { color: #b9c5be; }
+.nera .dove { color: #9fb0a7; }
 .nera ul.elenco a:hover .dove { color: #fff; }
-.nera .riga .dove { border-color: #3a3d39; }
+.nera .riga .dove { border-color: #35493f; }
 
 /* Servizi e prezzi */
 .sv-intro { margin: -16px 0 32px; color: var(--muted); font-size: 18px; max-width: 36em; }
 .sv-griglia { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--rule); }
 .sv { display: flex; flex-direction: column; padding: 40px 44px 40px 0; border-bottom: 1px solid var(--rule); }
 .sv:nth-child(2n) { padding: 40px 0 40px 44px; border-left: 1px solid var(--rule); }
-.sv-num { align-self: flex-start; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font: 700 14px var(--display); color: #fff; background: var(--nera); margin-bottom: 14px; }
+.sv-num { align-self: flex-start; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font: 700 14px var(--display); color: #fff; background: var(--accent); margin-bottom: 14px; }
 .sv h3 { font: 600 27px/1.2 var(--display); letter-spacing: -.02em; margin: 0; }
 .sv-per { color: var(--muted); font-size: 16px; line-height: 1.55; margin: 6px 0 16px; }
 .sv-prezzo { font: 700 28px/1.25 var(--display); margin: 0; letter-spacing: -.015em; }
@@ -109,7 +110,7 @@ ul.elenco a:hover .dove svg { transform: translate(2px, -2px); }
 .sv-nota b { color: var(--ink); }
 .sv ul { margin: 16px 0 20px; padding-left: 18px; font-size: 16px; line-height: 1.6; }
 .sv li { margin: 4px 0; }
-.sv-caso { margin: auto 0 0; background: var(--chiara); border-left: 3px solid var(--nera); padding: 12px 16px; font-size: 15px; line-height: 1.55; }
+.sv-caso { margin: auto 0 0; background: var(--chiara); border-left: 4px solid var(--sole); padding: 12px 16px; font-size: 15px; line-height: 1.55; }
 .sv-caso a { text-decoration: underline; text-underline-offset: 2px; }
 .sv-come { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 44px 0 8px; font-size: 16px; line-height: 1.6; color: var(--muted); }
 .sv-come b { display: block; font: 600 19px var(--display); color: var(--ink); margin-bottom: 4px; }
@@ -130,10 +131,10 @@ ul.elenco a:hover .dove svg { transform: translate(2px, -2px); }
 .bl-titolo { font: 600 clamp(22px, 2.3vw, 27px)/1.25 var(--display); letter-spacing: -.02em; color: var(--ink); margin: 0 0 12px; text-wrap: balance; }
 .bl-titolo a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
 .bl-data { font: 500 15px var(--display); color: var(--soft); margin: 0 0 14px; }
-.bl-estratto { font-size: 16px; line-height: 1.65; color: #2b2d30; margin: 0 0 24px; }
-.bl-leggi { align-self: flex-start; margin-top: auto; font: 600 15px var(--display); background: var(--nera); color: #fff;
+.bl-estratto { font-size: 16px; line-height: 1.65; color: #3d4a44; margin: 0 0 24px; }
+.bl-leggi { align-self: flex-start; margin-top: auto; font: 600 15px var(--display); background: var(--accent); color: #fff;
   padding: 10px 22px; border-radius: 999px; transition: background-color .15s; }
-.bl-leggi:hover { background: var(--accent); }
+.bl-leggi:hover { background: var(--nera); }
 
 /* Pagina del blog */
 .blog-testa { padding: 72px 0 24px; }
@@ -167,8 +168,8 @@ h1 { font: 600 clamp(40px, 5.6vw, 62px)/1.05 var(--display); letter-spacing: -.0
 .art-indietro:hover { text-decoration: underline; }
 
 /* Piede nero */
-footer { background: var(--nera); color: #8d908b; font-size: 14px; }
-footer .wrap { border-top: 1px solid #2c2e2b; padding-top: 28px; padding-bottom: 44px; display: flex; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; }
+footer { background: var(--nera); color: #9fb0a7; font-size: 14px; }
+footer .wrap { border-top: 1px solid #24382f; padding-top: 28px; padding-bottom: 44px; display: flex; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; }
 footer p { margin: 0; }
 footer a:hover { color: #fff; }
 body.blog footer .wrap { border-top: 0; }
@@ -204,3 +205,6 @@ body.blog footer .wrap { border-top: 0; }
   .dove { grid-column: 1; grid-row: auto; margin-top: 2px; }
   .riga .dove { justify-self: start; }
 }
+
+/* La parola chiave: sottolineata col sole, mai testo giallo su chiaro */
+mark { background: linear-gradient(transparent 52%, var(--sole) 52%); color: inherit; padding: 0 .04em; }
