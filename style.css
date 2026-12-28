@@ -208,3 +208,9 @@ body.blog footer .wrap { border-top: 0; }
 
 /* La parola chiave: sottolineata col sole, mai testo giallo su chiaro */
 mark { background: linear-gradient(transparent 52%, var(--sole) 52%); color: inherit; padding: 0 .04em; }
+
+/* due mappe gratis (29/12/2026) */
+.mappe { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; margin-bottom: 32px; }
+.mappa img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 12px; }
+.mappa p { margin: 12px 0 0; font-weight: 600; }
+#paga[aria-disabled] { opacity: .45; cursor: not-allowed; }
