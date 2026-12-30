@@ -27,6 +27,7 @@ Contatti: ceseri@gmail.com, telefono 339 376 7210. La prima consulenza è gratui
 
 ## Blog
 
+- [L'IA trova gli errori negli studi scientifici. Il giudizio resta a noi](https://fabioceseri.it/blog/intelligenza-artificiale-trova-errori-negli-studi-scientifici/): Cinquecento articoli segnalati su oltre un milione esaminati. Cosa ha trovato davvero l'intelligenza artificiale, e perché un errore non è per forza un imbroglio.
 - [Un computer per l'IA, uno per me: è durata una notte](https://fabioceseri.it/blog/un-computer-per-l-intelligenza-artificiale-uno-per-me/): Il Mac mini solo per l'intelligenza artificiale, il MacBook Air per me. Poi gli occhi hanno detto la loro. Come ho diviso i dispositivi e perché ho cambiato idea.
 - [Guida pratica a Nano Banana 3: le immagini di Google si correggono un pezzo alla volta](https://fabioceseri.it/blog/guida-pratica-nano-banana-3-immagini-google/): Cosa sa fare il nuovo modello di Google per creare e ritoccare immagini, dove si trova, quanto costa e dove sbaglia ancora. Con la guida in PDF da scaricare.
 - [I data center possono portare ricchezza: quattro esempi e tre condizioni](https://fabioceseri.it/blog/data-center-ricchezza-esempi-e-tre-condizioni/): A Odense scaldano 11.000 famiglie, in Virginia pagano un pezzo di scuole e strade. Ma energia, calore e acqua vanno messi per iscritto prima di dire sì.
